@@ -1,0 +1,55 @@
+{
+ "auditor": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
+  ],
+  "waiting": {
+   "goal": "2026-12-18T22:04:33Z"
+  }
+ },
+ "deploy": {
+  "missing": [
+   "BASE_SEPOLIA_PRIVATE_KEY"
+  ]
+ },
+ "doctor": {
+  "kind": "doctor",
+  "last_end": "2026-12-18T22:04:33Z",
+  "last_status": "ok"
+ },
+ "fix": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
+  ]
+ },
+ "scan": {
+  "defer_since": null,
+  "defers": 0,
+  "every": "7d",
+  "kind": "script",
+  "last_end": "2026-12-18T22:04:33Z",
+  "last_start": "2026-12-18T22:04:08Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "50397847339",
+  "waiting": {}
+ },
+ "site": {
+  "defer_since": null,
+  "defers": 0,
+  "every": null,
+  "kind": "script",
+  "last_end": "2026-12-18T22:04:33Z",
+  "last_start": "2026-12-18T22:04:08Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "50397847339",
+  "waiting": {
+   "goal": "2026-12-18T22:04:33Z"
+  }
+ }
+}
