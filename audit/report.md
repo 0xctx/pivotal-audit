@@ -3,7 +3,7 @@
 Written by the `scan` job from `audit/findings.json`. Triage notes are in [`audit/notes/`](notes/).
 
 - Tests: 2 passed, 0 failed.
-- PoCs ran on a Base Sepolia fork at block 73547942.
+- PoCs ran on a Base Sepolia fork at block 76608792.
 - Tools: forge 1.11.0, solc 0.8.39, slither 0.11.6.
 
 | Finding | Impact | Where | PoC |

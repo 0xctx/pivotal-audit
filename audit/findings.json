@@ -5,7 +5,7 @@
   "name": "Base Sepolia",
   "id": 84532,
   "rpc": "https://sepolia.base.org",
-  "block": 73547942
+  "block": 76608792
  },
  "tools": {
   "forge": "1.11.0",
