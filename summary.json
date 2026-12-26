@@ -3,14 +3,12 @@
   "auditor": {
    "every": null,
    "kind": "agent",
-   "last_end": "2026-12-18T22:05:26Z",
-   "last_start": "2026-12-18T22:05:17Z",
+   "last_end": "2026-12-26T00:08:05Z",
+   "last_start": "2026-12-26T00:07:46Z",
    "last_status": "needs-setup",
    "next_try": null,
    "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
-   "waiting": {
-    "goal": "2026-12-26T00:07:23Z"
-   }
+   "waiting": {}
   },
   "deploy": {
    "every": null,
@@ -45,14 +43,12 @@
   "site": {
    "every": null,
    "kind": "script",
-   "last_end": "2026-12-18T22:05:26Z",
-   "last_start": "2026-12-18T22:05:11Z",
+   "last_end": "2026-12-26T00:08:05Z",
+   "last_start": "2026-12-26T00:07:48Z",
    "last_status": "ok",
    "next_try": null,
    "reason": "",
-   "waiting": {
-    "goal": "2026-12-26T00:07:23Z"
-   }
+   "waiting": {}
   }
  },
  "runs": [
@@ -160,8 +156,50 @@
    "status": "ok",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-26T00:07:46Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "auditor",
+   "leg": "auditor-1",
+   "merged": null,
+   "model": "coder",
+   "pr": null,
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
+   "review": "checker",
+   "rounds": 0,
+   "run": "51868600356",
+   "start": "2026-12-26T00:07:46Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-26T00:07:53Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "site",
+   "leg": "site-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "51868600356",
+   "start": "2026-12-26T00:07:48Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-26T00:07:23Z"
+ "updated": "2026-12-26T00:08:05Z"
 }

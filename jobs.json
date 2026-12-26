@@ -2,17 +2,15 @@
  "auditor": {
   "every": null,
   "kind": "agent",
-  "last_end": "2026-12-18T22:05:26Z",
-  "last_start": "2026-12-18T22:05:17Z",
+  "last_end": "2026-12-26T00:08:05Z",
+  "last_start": "2026-12-26T00:07:46Z",
   "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
   ],
   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
-  "run": "50397984720",
-  "waiting": {
-   "goal": "2026-12-26T00:07:23Z"
-  }
+  "run": "51868600356",
+  "waiting": {}
  },
  "deploy": {
   "missing": [
@@ -48,15 +46,13 @@
   "defers": 0,
   "every": null,
   "kind": "script",
-  "last_end": "2026-12-18T22:05:26Z",
-  "last_start": "2026-12-18T22:05:11Z",
+  "last_end": "2026-12-26T00:08:05Z",
+  "last_start": "2026-12-26T00:07:48Z",
   "last_status": "ok",
   "missing": [],
   "next_try": null,
   "reason": "",
-  "run": "50397984720",
-  "waiting": {
-   "goal": "2026-12-26T00:07:23Z"
-  }
+  "run": "51868600356",
+  "waiting": {}
  }
 }
