@@ -10,7 +10,9 @@
   ],
   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
   "run": "50397984720",
-  "waiting": {}
+  "waiting": {
+   "goal": "2026-12-26T00:07:23Z"
+  }
  },
  "deploy": {
   "missing": [
@@ -32,13 +34,13 @@
   "defers": 0,
   "every": "7d",
   "kind": "script",
-  "last_end": "2026-12-18T22:04:33Z",
-  "last_start": "2026-12-18T22:04:08Z",
+  "last_end": "2026-12-26T00:07:23Z",
+  "last_start": "2026-12-26T00:06:59Z",
   "last_status": "ok",
   "missing": [],
   "next_try": null,
   "reason": "",
-  "run": "50397847339",
+  "run": "51868524619",
   "waiting": {}
  },
  "site": {
@@ -53,6 +55,8 @@
   "next_try": null,
   "reason": "",
   "run": "50397984720",
-  "waiting": {}
+  "waiting": {
+   "goal": "2026-12-26T00:07:23Z"
+  }
  }
 }
